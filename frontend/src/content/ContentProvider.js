@@ -93,7 +93,8 @@ function mergeLive(live) {
         }
       : fallbackProfile,
     experience: mergeExperience(live?.experience),
-    education: Array.isArray(live?.education) ? live.education : fallbackEducation,
+    // Keep education + skills pinned to the resume-synced frontend source of truth.
+    education: fallbackEducation,
     skillGroups: fallbackSkillGroups,
     projects: mergeProjects(live?.projects),
     resume: live?.resume || { file: null, available: false, updatedAt: null },
