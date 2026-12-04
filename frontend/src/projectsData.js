@@ -1,7 +1,7 @@
 export const projects = [
   {
     id: 8,
-    title: 'Lugensa AI: Evidence-Backed Location Research Agent',
+    title: 'Lugensa AI: Agentic RAG Research System for Place Intelligence',
     category: 'ml',
     featured: true,
     comingSoon: false,
@@ -39,12 +39,11 @@ export const projects = [
       'RAG',
     ],
     highlights: [
-      'Built an adaptive research pipeline: resolve place → plan topics → retrieve evidence → verify claims → synthesize cited answers',
-      'Grounded every claim with a deterministic verifier (supported / contradicted / insufficient) — never LLM self-citation alone',
-      'Combined live web search, Reddit/regional forums, Wikipedia/Wikivoyage, OpenStreetMap, optional Google Places, and a 30-day live feed',
-      'Translated foreign-language sources locally with Argos Translate and searched in the place’s own language for better coverage',
-      'Shipped a MapLibre + Tailwind workspace UI with map, chat, evidence cards, and community/live-feed panels',
-      'Ran fully on local Ollama models so there is no billed model API anywhere in the stack',
+      'Built a reflector-driven agentic RAG pipeline (FastAPI) that plans topics, searches 6+ sources, and returns cited answers',
+      'Cut unsupported claims from 53% to 4% with a deterministic, non-LLM claim verifier (10-question benchmark)',
+      'Ran the full stack on a local Qwen3 model via Ollama with hybrid keyword + MiniLM retrieval — zero billed model API costs',
+      'Local-language search for ~60 countries raised sources found for one test place from 3–4 to 10',
+      'Shipped a React 19/TypeScript/MapLibre UI with live SSE streaming; 563 Pytest + 60 Playwright tests, CI with CodeQL',
     ],
     metrics: [
       {
@@ -72,7 +71,7 @@ export const projects = [
   },
   {
     id: 7,
-    title: 'Enterprise Asset Management System (PLM)',
+    title: 'Talon Vault: Enterprise Asset and Operations Management System (PLM)',
     category: 'full-stack',
     featured: true,
     highlightTags: [
@@ -111,12 +110,11 @@ export const projects = [
       'PLM',
     ],
     highlights: [
-      'Built core modules: inventory, document control, form builder, training, approvals, and admin',
-      'Implemented PLM-style workflow states, revision handling, and immutable audit logging',
-      'Integrated Keycloak authentication with a five-tier RBAC model (35+ permission flags)',
-      'Delivered 66 REST endpoints across 11 route modules over 24 MySQL tables',
-      'Designed dashboard analytics, AG Grid / Kendo grids, and responsive UI for daily operations',
-      'Covered core PLM workflows with Cypress end-to-end tests',
+      'Architected an enterprise-ready PLM platform in React/FastAPI (66 REST APIs) spanning 11 core business domains',
+      'Secured a 5-tier permission matrix (35+ granular permissions) with OAuth2 RBAC governance via Keycloak',
+      'Accelerated record management across 100+ assets using configurable Formbuilder-powered forms and Kendo UI grids',
+      'Ensured regulatory conformity with full audit trails by executing Draft-to-Obsolete state flows, containerized with Docker',
+      'Strengthened QA coverage by automating 155 end-to-end Cypress/TypeScript tests across login, forms, documents, approvals, training, and admin',
     ],
     metrics: [
       {
@@ -144,7 +142,7 @@ export const projects = [
   },
   {
     id: 9,
-    title: 'TodoWeave: NLP Task & Reminder Chat Assistant',
+    title: 'Conversational NLP Task & Reminder Chat Assistant',
     category: 'ml',
     featured: false,
     image: '/images/projects/todoweave-landing.png',
@@ -176,12 +174,9 @@ export const projects = [
       'Agentic AI',
     ],
     highlights: [
-      'Separated language understanding from execution: parser → dialogue clarifications → REST task API → APScheduler notifications',
-      'Recognized 7 chat intents with HF zero-shot classification and regex fallback; matched vague task references via sentence embeddings',
-      'Persisted ChatGPT-style conversation threads with multi-turn PendingClarification state in SQLite',
-      'Split multi-event messages into separate tasks; attached Meet/Zoom/Teams links; starred filters and month calendar views',
-      'Varied replies from a local phrasing pool (54 variants) with optional HF rephrasing — facts stay deterministic',
-      'Packaged with Docker Compose (11 REST endpoints, 4 DB tables) for one-command local runs',
+      'Built a FastAPI/React (Tailwind, Vite) chat assistant with a Hugging Face zero-shot intent classifier and regex fallback',
+      'Resolved ambiguous task references via BAAI/bge-small-en-v1.5 embedding similarity and multi-turn PendingClarification',
+      'Split multi-event messages via an opt-in HF segmenter (never computes dates); APScheduler, Alembic, Docker Compose',
     ],
     metrics: [
       {
@@ -246,11 +241,10 @@ export const projects = [
       'Healthcare',
     ],
     highlights: [
-      'Rebuilt legacy Medshop into a Spring Boot 3 REST API with a React/TypeScript SPA',
-      'Implemented three roles (Admin, Customer, Supplier) with server-side Spring Security enforcement',
-      'Delivered catalog search/filter, orders, stock requests, support tickets, and admin dashboards (26 endpoints)',
-      'Added OpenAPI/Swagger docs, JUnit + Vitest tests, and GitHub Actions CI/CD',
-      'Deployed frontend to Netlify and backend to Render with Docker Compose support',
+      'Enabled multi-tenant wholesale operations by architecting a Spring Boot backend with 26 REST APIs',
+      'Prevented order failures by securing multi-tenant workflows with JWT, Spring Security, and global error handling',
+      'Produced 85%+ test coverage by streamlining CI/CD pipelines with Docker and GitHub Actions using JUnit and Vitest',
+      'Established IaC foundations with Terraform on AWS prior to Docker/GitHub Actions migration',
     ],
     metrics: [
       {
