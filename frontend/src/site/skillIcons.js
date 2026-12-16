@@ -13,6 +13,12 @@ const ALIAS = {
   'Express.js': 'Express',
   'Tailwind CSS': 'Tailwind',
   'Node': 'Node.js',
+  'C/C++': 'C++',
+  'HTML/CSS': 'HTML',
+  'Telerik Kendo UI': 'Kendo UI',
+  'Google Cloud Platform (GCP)': 'GCP',
+  'Keycloak (OAuth2/RBAC)': 'Keycloak',
+  'Agentic Workflows': 'Agentic AI',
 };
 
 /** Compact custom marks for brands missing from the icon pack. */
@@ -70,6 +76,11 @@ const CUSTOM = {
   Moqups: {
     path: 'M4 4h7v7H4zm9 0h7v4h-7zM4 13h4v7H4zm6 3h10v4H10zm0-3h10v2H10z',
     hex: '7B61FF',
+    viewBox: '0 0 24 24',
+  },
+  CodeQL: {
+    path: 'M12 1 3 4.5v6.2c0 5.6 3.8 10.4 9 12.3 5.2-1.9 9-6.7 9-12.3V4.5zm-1.5 5a4.5 4.5 0 0 1 3.7 7.07l3.1 3.1-1.42 1.41-3.1-3.1A4.5 4.5 0 1 1 10.5 6zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z',
+    hex: '2F81F7',
     viewBox: '0 0 24 24',
   },
   Express: {

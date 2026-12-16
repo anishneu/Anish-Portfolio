@@ -158,3 +158,6 @@ backend/data/images/
 
 # Do NOT ignore package.json or package-lock.json — required for CI/deploy.
 
+
+# Claude desktop app (local dev-server preview config)
+.claude/

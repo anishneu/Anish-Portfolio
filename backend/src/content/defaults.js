@@ -3,27 +3,21 @@
 const profile = {
   name: 'Anish Kuila',
   headline:
-    'Software Engineer | Full-Stack & AI/ML | Java, Python, React, Spring Boot, SQL | MS @ Northeastern University | RVCE ’22',
-  tagline: 'Building production-grade full-stack systems with FastAPI, Spring Boot, React, and Node.js.',
-  status: 'Open to 2026-2027 Software Engineer/Full-Stack roles',
+    'Software Engineer · Full-Stack & AI/ML · M.S. Northeastern University · RVCE ’22',
+  status: 'Stay Tuned · 2027',
   ticker:
-    'Open to 2026-2027 Software Engineer/Full-Stack roles — full-time & intern · Willing to relocate to any city in the US',
+    'Stay Tuned · 2027 ✦ Next chapter locked in ✦ Until then, still building, shipping and learning',
   location: 'Boston, Massachusetts',
   residence: 'Boston, Massachusetts',
   phone: '+1 (617) 581-5833',
   citizenship: 'US Citizen',
   emails: {
     primary: 'anishkuila006@gmail.com',
-    school: 'kuila.a@northeastern.edu',
   },
   links: {
     linkedin: 'https://www.linkedin.com/in/anish-kuila/',
     github: 'https://github.com/anishneu',
     portfolio: 'https://anishkuila.netlify.app',
-  },
-  quote: {
-    text: 'The best way to predict the future is to create it.',
-    attribution: 'Peter Drucker',
   },
   about: [
     'I’m Anish — a software engineer in Boston who likes building products people can actually pick up and use. I just finished my M.S. in Software Engineering Systems at Northeastern, after a B.E. in Computer Science at R.V. College of Engineering in Bangalore.',
@@ -35,38 +29,8 @@ const profile = {
     { name: 'Hindi', level: 80 },
     { name: 'Bengali', level: 70 },
   ],
-  technicalProficiency: [
-    {
-      name: 'Programming Languages',
-      level: 95,
-      badges: ['Java', 'Python', 'TypeScript', 'JavaScript', 'SQL', 'Go', 'C/C++'],
-    },
-    {
-      name: 'Frontend & UI',
-      level: 90,
-      badges: ['React', 'Vite', 'Tailwind CSS', 'Bootstrap', 'Material UI', 'MapLibre GL', 'Kendo UI', 'HTML/CSS'],
-    },
-    {
-      name: 'Backend & Frameworks',
-      level: 92,
-      badges: ['Node.js', 'Express.js', 'Spring Boot', 'FastAPI', 'Django', 'Pydantic', 'Hibernate', 'REST APIs'],
-    },
-    {
-      name: 'AI / Machine Learning',
-      level: 88,
-      badges: ['RAG', 'Agentic Workflows', 'LLM', 'Ollama', 'Hugging Face', 'PyTorch', 'TensorFlow', 'OpenCV'],
-    },
-    {
-      name: 'Data & Cloud',
-      level: 85,
-      badges: ['MySQL', 'MongoDB', 'AWS', 'GCP', 'Docker', 'Terraform', 'GitHub Actions', 'CI/CD'],
-    },
-    {
-      name: 'Testing, Security & Tools',
-      level: 90,
-      badges: ['Pytest', 'Vitest', 'Cypress', 'JUnit', 'Spring Security', 'Keycloak', 'Cursor', 'GitHub Copilot'],
-    },
-  ],
+  // Short "core stack" strip in the sidebar; the full list lives in skillGroups (Skills tab).
+  coreStack: ['Java', 'Python', 'TypeScript', 'React', 'Spring Boot', 'FastAPI', 'Docker', 'AWS'],
   certifications: [
     {
       title: 'Problem Solving (Intermediate)',
