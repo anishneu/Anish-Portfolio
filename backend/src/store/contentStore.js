@@ -106,7 +106,7 @@ function publicContent(doc, { history = false } = {}) {
       ...(data.profile || defaults.profile),
       status: defaults.profile.status,
       ticker: defaults.profile.ticker,
-      technicalProficiency: defaults.profile.technicalProficiency,
+      coreStack: defaults.profile.coreStack,
       certifications: defaults.profile.certifications,
       stats: defaults.profile.stats,
     },

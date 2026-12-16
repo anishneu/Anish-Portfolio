@@ -87,7 +87,7 @@ function mergeLive(live) {
           ...live.profile,
           status: fallbackProfile.status,
           ticker: fallbackProfile.ticker,
-          technicalProficiency: fallbackProfile.technicalProficiency,
+          coreStack: fallbackProfile.coreStack,
           certifications: fallbackProfile.certifications,
           stats: fallbackProfile.stats,
         }
